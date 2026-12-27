@@ -1,0 +1,4 @@
+# Eldoria V3
+Node.js 18+. npm start. Abra localhost:3000. Publique no Render usando render.yaml. 3–10 jogadores. O anfitrião escolhe campanha e pode pausar. O mesmo navegador guarda a identificação local. O servidor grava saves.json; para persistência após redeploy configure SAVE_FILE em disco persistente. As campanhas reutilizam regiões e mecânicas, com abertura e chefe diferentes. Aparência por paletas e animação CSS.
+
+V4: D20 individual gerado pelo servidor; força = 12 + melhorias + 4 por ponto de poder. Golpes mágicos multiplicam força pelo D20. Ações defensivas mantêm regras V3. Energia dos adversários multiplicada por 8.
