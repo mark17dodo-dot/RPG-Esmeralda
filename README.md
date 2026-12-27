@@ -4,3 +4,4 @@ Node.js 18+. npm start. Abra localhost:3000. Publique no Render usando render.ya
 V4: D20 individual gerado pelo servidor; força = 12 + melhorias + 4 por ponto de poder. Golpes mágicos multiplicam força pelo D20. Ações defensivas mantêm regras V3. Energia dos adversários multiplicada por 8.
 
 V5: modo solo, aparência somente no lobby, atualização sem reconstrução quando o estado não muda, ilustrações vetoriais.
+V6: habilidades por classe, D20, 100 XP por vitória, votação coletiva. Floresta densa uma vez por grupo. Classe futura opcional no lobby.
