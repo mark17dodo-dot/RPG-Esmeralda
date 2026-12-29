@@ -8,3 +8,5 @@ V9: A Última Aurora. Nova campanha com 50 encontros, rotas irreversíveis e esc
 V10: 24 retratos PNG por raça e classe, prévia na seleção e exibição durante a aventura. Recorte automático; pode haver resíduos de fundo. Moradores e NPCs mantêm arte anterior.
 
 V11: seleção somente de raça e classe, sem variações de cor. Retrato escolhido aparece desde o lobby e durante toda a aventura, inclusive antes de desbloquear os poderes.
+
+V12: recortes refeitos a partir da folha original, com margens individuais e transparência suavizada. Mecânicas V11 preservadas.
